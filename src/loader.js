@@ -1,6 +1,6 @@
 const github = require('@actions/github');
 const { Octokit } = require('octokit');
-const fs = require('fs');
+const fs = require('node:fs');
 const yaml = require('js-yaml');
 
 exports.loadSpecFromMainBranch = async (authToken, fileName, format) => {
